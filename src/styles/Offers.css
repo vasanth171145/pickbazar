@@ -1,0 +1,108 @@
+.offers-page {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.offers-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.offers-header {
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.offers-banner {
+  background: linear-gradient(135deg, #1fab89 0%, #16a085 100%);
+  color: #fff;
+  padding: 3rem 2rem;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.offers-banner h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2.5rem;
+}
+
+.offers-banner p {
+  margin: 0;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.offers-content {
+  padding: 2rem;
+}
+
+.offers-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.stat-card {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.stat-number {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1fab89;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  display: block;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.offers-grid-section {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.offers-grid-section h2 {
+  margin: 0 0 2rem 0;
+  color: #333;
+}
+
+.no-offers {
+  text-align: center;
+  padding: 3rem;
+  color: #999;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .offers-content {
+    padding: 1rem;
+  }
+
+  .offers-banner {
+    padding: 2rem 1rem;
+  }
+
+  .offers-banner h1 {
+    font-size: 1.8rem;
+  }
+
+  .offers-stats {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .offers-grid-section {
+    padding: 1rem;
+  }
+}
